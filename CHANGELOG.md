@@ -1,3 +1,10 @@
+## [5.1.3](https://github.com/sweetalert2/sweetalert2-react-content/compare/v5.1.2...v5.1.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* reduce the bundle size by 40% ([ca7084f](https://github.com/sweetalert2/sweetalert2-react-content/commit/ca7084fef75aeabe7b8daaff987f93c59b42a3fa)), closes [#289](https://github.com/sweetalert2/sweetalert2-react-content/issues/289)
+
 ## [5.1.2](https://github.com/sweetalert2/sweetalert2-react-content/compare/v5.1.1...v5.1.2) (2026-03-15)
 
 
