@@ -20,6 +20,16 @@ The following options can be React elements:
 - `iconHtml`
 - `loaderHtml`
 
+## Security: strings are rendered as HTML
+
+Unlike in JSX, **strings** passed to these options are rendered as HTML and are **not** sanitized or escaped.
+The same goes for strings in the shorthand `MySwal.fire(title, html)`. To show user input, pass it as a React element:
+
+```jsx
+MySwal.fire({ title: userInput }) // unsafe, allows XSS attacks
+MySwal.fire({ title: <>{userInput}</> }) // safe, React escapes it
+```
+
 ## Installation
 
 ```bash
