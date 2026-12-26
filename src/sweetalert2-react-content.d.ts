@@ -39,58 +39,14 @@ export type ReactSweetAlertOptions = Overwrite<SweetAlertOptions, ReactOptions>
 type ReactElementOr<K extends keyof SweetAlertOptions> = SweetAlertOptions[K] | ReactElement<any>
 
 interface ReactOptions {
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   title?: ReactElementOr<'title'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   html?: ReactElementOr<'html'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   confirmButtonText?: ReactElementOr<'confirmButtonText'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   denyButtonText?: ReactElementOr<'denyButtonText'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   cancelButtonText?: ReactElementOr<'cancelButtonText'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   footer?: ReactElementOr<'footer'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   closeButtonHtml?: ReactElementOr<'closeButtonHtml'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   iconHtml?: ReactElementOr<'iconHtml'>
-
-  /**
-   * [Security] A string is rendered as HTML and is NOT sanitized. To show user input,
-   * pass it as a React element, which escapes it: `<>{userInput}</>`
-   */
   loaderHtml?: ReactElementOr<'loaderHtml'>
 }
 
